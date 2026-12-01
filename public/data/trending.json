@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:15:27.156Z",
+  "generatedAt": "2026-12-01T11:50:42.240Z",
   "sourceLabel": "GitHub API 公开仓库搜索",
   "boards": {
     "GitHub": {
@@ -16,7 +16,7 @@
           "name": "f/prompts.chat",
           "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
           "language": "MDX",
-          "stars": "178.9k",
+          "stars": "179k",
           "change": "今日入榜",
           "url": "https://github.com/f/prompts.chat"
         },
@@ -24,7 +24,7 @@
           "name": "thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
           "language": "TypeScript",
-          "stars": "120.7k",
+          "stars": "121k",
           "change": "今日入榜",
           "url": "https://github.com/thedotmack/claude-mem"
         },
@@ -32,7 +32,7 @@
           "name": "rasbt/LLMs-from-scratch",
           "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
           "language": "Jupyter Notebook",
-          "stars": "109.3k",
+          "stars": "109.4k",
           "change": "今日入榜",
           "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
@@ -40,49 +40,49 @@
           "name": "OpenHands/OpenHands",
           "description": "🙌 OpenHands: AI-Driven Development",
           "language": "TypeScript",
-          "stars": "94.6k",
+          "stars": "94.7k",
           "change": "今日入榜",
           "url": "https://github.com/OpenHands/OpenHands"
-        },
-        {
-          "name": "usestrix/strix",
-          "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-          "language": "Python",
-          "stars": "78.3k",
-          "change": "今日入榜",
-          "url": "https://github.com/usestrix/strix"
         },
         {
           "name": "mvanhorn/last30days-skill",
           "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "language": "Python",
-          "stars": "77.5k",
+          "stars": "78.6k",
           "change": "今日入榜",
           "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "name": "usestrix/strix",
+          "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+          "language": "Python",
+          "stars": "78.5k",
+          "change": "今日入榜",
+          "url": "https://github.com/usestrix/strix"
         },
         {
           "name": "jingyaogong/minimind",
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
-          "stars": "73k",
+          "stars": "74.1k",
           "change": "今日入榜",
           "url": "https://github.com/jingyaogong/minimind"
-        },
-        {
-          "name": "Kong/kong",
-          "description": "🦍 The API and AI Gateway",
-          "language": "Lua",
-          "stars": "44.4k",
-          "change": "今日入榜",
-          "url": "https://github.com/Kong/kong"
         },
         {
           "name": "nautechsystems/nautilus_trader",
           "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
           "language": "Rust",
-          "stars": "31.9k",
+          "stars": "32k",
           "change": "今日入榜",
           "url": "https://github.com/nautechsystems/nautilus_trader"
+        },
+        {
+          "name": "Lightning-AI/pytorch-lightning",
+          "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
+          "language": "Python",
+          "stars": "31.5k",
+          "change": "今日入榜",
+          "url": "https://github.com/Lightning-AI/pytorch-lightning"
         }
       ],
       "weekly": [
@@ -98,7 +98,7 @@
           "name": "f/prompts.chat",
           "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
           "language": "MDX",
-          "stars": "178.9k",
+          "stars": "179k",
           "change": "近7日入榜 7 天",
           "url": "https://github.com/f/prompts.chat"
         },
@@ -106,7 +106,7 @@
           "name": "thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
           "language": "TypeScript",
-          "stars": "120.7k",
+          "stars": "121k",
           "change": "近7日入榜 7 天",
           "url": "https://github.com/thedotmack/claude-mem"
         },
@@ -114,7 +114,7 @@
           "name": "rasbt/LLMs-from-scratch",
           "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
           "language": "Jupyter Notebook",
-          "stars": "109.3k",
+          "stars": "109.4k",
           "change": "近7日入榜 7 天",
           "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
@@ -122,31 +122,31 @@
           "name": "OpenHands/OpenHands",
           "description": "🙌 OpenHands: AI-Driven Development",
           "language": "TypeScript",
-          "stars": "94.6k",
+          "stars": "94.7k",
           "change": "近7日入榜 7 天",
           "url": "https://github.com/OpenHands/OpenHands"
-        },
-        {
-          "name": "usestrix/strix",
-          "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-          "language": "Python",
-          "stars": "78.3k",
-          "change": "近7日入榜 7 天",
-          "url": "https://github.com/usestrix/strix"
         },
         {
           "name": "mvanhorn/last30days-skill",
           "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "language": "Python",
-          "stars": "77.5k",
+          "stars": "78.6k",
           "change": "近7日入榜 7 天",
           "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "name": "usestrix/strix",
+          "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+          "language": "Python",
+          "stars": "78.5k",
+          "change": "近7日入榜 7 天",
+          "url": "https://github.com/usestrix/strix"
         },
         {
           "name": "jingyaogong/minimind",
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
-          "stars": "73k",
+          "stars": "74.1k",
           "change": "近7日入榜 7 天",
           "url": "https://github.com/jingyaogong/minimind"
         },
@@ -155,7 +155,7 @@
           "description": "🦍 The API and AI Gateway",
           "language": "Lua",
           "stars": "44.4k",
-          "change": "近7日入榜 7 天",
+          "change": "近7日入榜 6 天",
           "url": "https://github.com/Kong/kong"
         },
         {
@@ -163,7 +163,7 @@
           "description": "💫 Industrial-strength Natural Language Processing (NLP) in Python",
           "language": "Python",
           "stars": "34.1k",
-          "change": "近7日入榜 5 天",
+          "change": "近7日入榜 4 天",
           "url": "https://github.com/explosion/spaCy"
         }
       ],
@@ -180,7 +180,7 @@
           "name": "f/prompts.chat",
           "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
           "language": "MDX",
-          "stars": "178.9k",
+          "stars": "179k",
           "change": "近30日入榜 30 天",
           "url": "https://github.com/f/prompts.chat"
         },
@@ -188,7 +188,7 @@
           "name": "thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
           "language": "TypeScript",
-          "stars": "120.7k",
+          "stars": "121k",
           "change": "近30日入榜 30 天",
           "url": "https://github.com/thedotmack/claude-mem"
         },
@@ -196,7 +196,7 @@
           "name": "OpenHands/OpenHands",
           "description": "🙌 OpenHands: AI-Driven Development",
           "language": "TypeScript",
-          "stars": "94.6k",
+          "stars": "94.7k",
           "change": "近30日入榜 30 天",
           "url": "https://github.com/OpenHands/OpenHands"
         },
@@ -204,7 +204,7 @@
           "name": "usestrix/strix",
           "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
           "language": "Python",
-          "stars": "78.3k",
+          "stars": "78.5k",
           "change": "近30日入榜 30 天",
           "url": "https://github.com/usestrix/strix"
         },
@@ -212,7 +212,7 @@
           "name": "rasbt/LLMs-from-scratch",
           "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
           "language": "Jupyter Notebook",
-          "stars": "109.3k",
+          "stars": "109.4k",
           "change": "近30日入榜 26 天",
           "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
@@ -220,15 +220,15 @@
           "name": "nautechsystems/nautilus_trader",
           "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
           "language": "Rust",
-          "stars": "31.9k",
-          "change": "近30日入榜 20 天",
+          "stars": "32k",
+          "change": "近30日入榜 21 天",
           "url": "https://github.com/nautechsystems/nautilus_trader"
         },
         {
           "name": "jingyaogong/minimind",
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
-          "stars": "73k",
+          "stars": "74.1k",
           "change": "近30日入榜 15 天",
           "url": "https://github.com/jingyaogong/minimind"
         },
