@@ -1,7 +1,111 @@
 {
-  "generatedAt": "2026-12-02T10:52:51.325Z",
+  "generatedAt": "2026-12-03T13:25:03.954Z",
   "sourceLabel": "官方公开 RSS / Atom",
   "items": [
+    {
+      "id": "live-1egdq0",
+      "type": "官方更新",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-19a8pm",
+      "type": "官方更新",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-11t77vy",
+      "type": "官方更新",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "source": "GitHub Blog",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "sourceUrl": "https://github.blog/tag/ai/feed/",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-135y9x9",
+      "type": "官方更新",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-1gw9mq9",
+      "type": "官方更新",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-63iuno",
+      "type": "官方更新",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-1vjs1fg",
+      "type": "官方更新",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-1x0s1hi",
+      "type": "官方更新",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
     {
       "id": "live-7egz98",
       "type": "官方更新",
@@ -13,7 +117,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "publishedAt": "2026-12-01T16:30:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1d3pvi0",
@@ -26,7 +130,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
       "publishedAt": "2026-11-30T17:30:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1j9lcrz",
@@ -39,7 +143,7 @@
       "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
       "publishedAt": "2026-11-30T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1woe4mf",
@@ -52,7 +156,7 @@
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1e69fbt",
@@ -65,7 +169,7 @@
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-dwisns",
@@ -78,7 +182,7 @@
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1hcaqa4",
@@ -91,7 +195,7 @@
       "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
       "publishedAt": "2026-11-25T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-6ft9mx",
@@ -104,7 +208,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
       "publishedAt": "2026-11-25T15:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-im3irj",
@@ -117,7 +221,7 @@
       "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-xugxe3",
@@ -130,7 +234,7 @@
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "publishedAt": "2026-11-24T13:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-4ihi2y",
@@ -143,33 +247,7 @@
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "publishedAt": "2026-11-24T11:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-d78bq0",
-      "type": "官方更新",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-f0jua1",
-      "type": "官方更新",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-uxdyvv",
@@ -182,7 +260,33 @@
       "url": "https://openai.com/business/customer-stories/ifood",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-f0jua1",
+      "type": "官方更新",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-d78bq0",
+      "type": "官方更新",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1jfaljy",
@@ -195,7 +299,7 @@
       "url": "https://openai.com/index/introducing-shirudo",
       "publishedAt": "2026-11-23T21:20:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-w8i680",
@@ -208,7 +312,7 @@
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-crd4x6",
@@ -221,7 +325,7 @@
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-gw5of9",
@@ -234,7 +338,7 @@
       "url": "https://openai.com/index/perplexity-and-intelligence",
       "publishedAt": "2026-11-22T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1q6864l",
@@ -247,7 +351,7 @@
       "url": "https://openai.com/index/combatting-adversarial-distillation",
       "publishedAt": "2026-11-20T10:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-og5kbd",
@@ -260,7 +364,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1jx00df",
@@ -273,7 +377,7 @@
       "url": "https://openai.com/index/introducing-medchembench",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1yftal6",
@@ -286,7 +390,7 @@
       "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
       "publishedAt": "2026-11-19T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-17qcfx0",
@@ -299,7 +403,7 @@
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1606ae7",
@@ -312,7 +416,7 @@
       "url": "https://openai.com/business/learn/deploying-daybreak-red",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-2go08r",
@@ -325,20 +429,7 @@
       "url": "https://openai.com/business/learn/pr-scans-demo",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-1rbg4",
-      "type": "官方更新",
-      "title": "Explore the Codex Security Plugin",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-15x0z9q",
@@ -351,7 +442,20 @@
       "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
+    },
+    {
+      "id": "live-1rbg4",
+      "type": "官方更新",
+      "title": "Explore the Codex Security Plugin",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "source": "OpenAI",
+      "time": "最新收录",
+      "theme": "official",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1jsbivk",
@@ -364,7 +468,7 @@
       "url": "https://openai.com/index/the-silent-consensus",
       "publishedAt": "2026-11-18T10:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1qrlnq",
@@ -377,7 +481,7 @@
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1y4qlx0",
@@ -390,7 +494,7 @@
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-s079z7",
@@ -403,7 +507,7 @@
       "url": "https://openai.com/index/inside-the-codex-sandbox",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-1gpt3ye",
@@ -416,7 +520,7 @@
       "url": "https://openai.com/index/managing-frontier-ai-risk",
       "publishedAt": "2026-11-18T06:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-18t5zqe",
@@ -429,7 +533,7 @@
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-14qgvnx",
@@ -442,7 +546,7 @@
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-55occa",
@@ -455,7 +559,7 @@
       "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
       "publishedAt": "2026-11-17T18:29:29.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-9379x9",
@@ -468,7 +572,7 @@
       "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
       "publishedAt": "2026-11-17T18:20:40.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-b9o95m",
@@ -481,7 +585,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
       "publishedAt": "2026-11-17T17:45:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-mmiis0",
@@ -494,7 +598,7 @@
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-kf9qcn",
@@ -507,7 +611,7 @@
       "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     },
     {
       "id": "live-9ed4ur",
@@ -520,111 +624,7 @@
       "url": "https://openai.com/index/astra-law-6-2",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-16c690w",
-      "type": "官方更新",
-      "title": "Introducing OpenAI for Chile",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-19tha7f",
-      "type": "官方更新",
-      "title": "Broadening access to AI for scientists",
-      "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "publishedAt": "2026-11-16T17:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-1oot9zh",
-      "type": "官方更新",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "publishedAt": "2026-11-16T17:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-1do601r",
-      "type": "官方更新",
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/index/science-at-the-frontier",
-      "publishedAt": "2026-11-16T12:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-1vgkrx3",
-      "type": "官方更新",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/business/customer-stories/revolut",
-      "publishedAt": "2026-11-16T09:30:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-mnkqys",
-      "type": "官方更新",
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "publishedAt": "2026-11-16T09:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-u7ncnt",
-      "type": "官方更新",
-      "title": "Our first phase of embedded assessments",
-      "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
-    },
-    {
-      "id": "live-669qg6",
-      "type": "官方更新",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "source": "OpenAI",
-      "time": "最新收录",
-      "theme": "official",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "publishedAt": "2026-11-16T06:00:00.000Z",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-02T10:52:51.325Z"
+      "generatedAt": "2026-12-03T13:25:03.954Z"
     }
   ]
 }
