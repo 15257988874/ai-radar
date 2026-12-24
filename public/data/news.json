@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:38:35.816Z",
+  "generatedAt": "2026-12-24T10:23:10.139Z",
   "sourceLabel": "官方公开 RSS / Atom",
   "items": [
     {
@@ -13,7 +13,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-sadt3h",
@@ -26,7 +26,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1lfqvya",
@@ -39,7 +39,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "publishedAt": "2026-12-22T19:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-v53vof",
@@ -52,7 +52,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "publishedAt": "2026-12-22T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1t01ebe",
@@ -65,7 +65,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "publishedAt": "2026-12-22T12:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-wludtk",
@@ -78,7 +78,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-pspfgf",
@@ -91,7 +91,7 @@
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
       "publishedAt": "2026-12-21T17:30:16.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1uv523i",
@@ -104,7 +104,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1pc6n22",
@@ -117,7 +117,7 @@
       "url": "https://openai.com/index/voyager",
       "publishedAt": "2026-12-21T14:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1ptzocn",
@@ -130,7 +130,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "publishedAt": "2026-12-21T06:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-17zhu9y",
@@ -143,7 +143,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "publishedAt": "2026-12-21T05:44:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1igen06",
@@ -156,7 +156,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-hyrxfx",
@@ -169,7 +169,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-9o9a29",
@@ -182,7 +182,7 @@
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
       "publishedAt": "2026-12-18T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-ht39cj",
@@ -195,7 +195,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "publishedAt": "2026-12-18T11:30:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1bjn8km",
@@ -208,7 +208,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-hnhuuf",
@@ -221,7 +221,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1dy3j2d",
@@ -234,7 +234,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-14ov1x6",
@@ -247,7 +247,7 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-gdsz8p",
@@ -260,7 +260,7 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1evwu23",
@@ -273,7 +273,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1m3c8vz",
@@ -286,7 +286,7 @@
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
       "publishedAt": "2026-12-17T23:34:10.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-82mj0m",
@@ -299,7 +299,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-sa3nwq",
@@ -312,7 +312,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-860sz1",
@@ -325,7 +325,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
       "publishedAt": "2026-12-16T17:31:44.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-doeund",
@@ -338,7 +338,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1l6msxu",
@@ -351,7 +351,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-cq7kyf",
@@ -364,7 +364,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1r178am",
@@ -377,7 +377,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-q3237h",
@@ -390,7 +390,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
       "publishedAt": "2026-12-15T16:00:00.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-g6knwk",
@@ -403,7 +403,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-17pwa2t",
@@ -416,7 +416,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "publishedAt": "2026-12-15T06:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-esvfml",
@@ -429,7 +429,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "publishedAt": "2026-12-14T20:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-nofr0k",
@@ -442,7 +442,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1aazujz",
@@ -455,7 +455,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1ejwf81",
@@ -468,7 +468,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "publishedAt": "2026-12-14T12:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-2o43cw",
@@ -481,7 +481,7 @@
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-bwqdql",
@@ -494,7 +494,7 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1lyuetb",
@@ -507,7 +507,7 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1d1zk8q",
@@ -520,7 +520,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-tpzuit",
@@ -533,7 +533,7 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-17bbka6",
@@ -546,7 +546,7 @@
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
       "publishedAt": "2026-12-10T22:01:44.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-kthvrm",
@@ -559,7 +559,7 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "publishedAt": "2026-12-10T15:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-y02z42",
@@ -572,7 +572,7 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "publishedAt": "2026-12-10T14:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1prosir",
@@ -585,7 +585,7 @@
       "url": "https://openai.com/policies/au-privacy-information",
       "publishedAt": "2026-12-10T12:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1inpcdp",
@@ -598,7 +598,7 @@
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-1f9slh9",
@@ -611,7 +611,7 @@
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
       "publishedAt": "2026-12-10T01:36:41.000Z",
       "sourceUrl": "https://github.blog/tag/ai/feed/",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     },
     {
       "id": "live-13dc4h9",
@@ -624,7 +624,7 @@
       "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "sourceUrl": "https://openai.com/news/rss.xml",
-      "generatedAt": "2026-12-24T02:38:35.816Z"
+      "generatedAt": "2026-12-24T10:23:10.139Z"
     }
   ]
 }
